@@ -3,7 +3,7 @@
 
 package:
   name: r-matchingr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 49463f4265dddb2cc61ece771f6ff0f05293cb1f00122f97af3de894e895d3b2
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
